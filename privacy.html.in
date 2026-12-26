@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>岁记 E-Count · 隐私政策 / Privacy policy</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fffdfb;color:#25242a;font:17px/1.75 system-ui,sans-serif;border-top:5px solid #b33130;overflow-wrap:anywhere}
+main,header{max-width:46rem;margin:auto;padding:0 1.35rem}header,nav{display:flex;gap:1rem;flex-wrap:wrap;align-items:center}header{justify-content:space-between;padding-block:1.15rem;border-bottom:1px solid #eaded7}
+strong{font-size:1.2rem;letter-spacing:.025em}nav{font-size:.95rem}a{color:#a12726;text-underline-offset:.24em}a:focus-visible{outline:3px solid #005bb1;outline-offset:4px}nav a{padding:.55rem 0}
+h1{margin:1.5rem 0 .2rem;line-height:1.25;font-size:clamp(2rem,6vw,2.85rem);letter-spacing:-.025em}h2{font-size:1.2rem;line-height:1.5;margin:1.7rem 0 .3rem}p{margin:.3rem 0 1rem}small{color:#66545a}
+.lead{padding:1rem 1.15rem;background:#fcefeb;border-left:4px solid #b33130;margin-top:1.2rem}footer{display:grid;gap:.5rem;border-top:1px solid #eaded7;padding-block:1.4rem 3rem}
+article{scroll-margin-top:7rem}article:not(:first-child):not(:target),main:has(article:target) article:first-child:not(:target){display:none}
+</style></head><body>
+<header><strong>岁记 &nbsp; E-Count</strong><nav>
+<a lang="zh-Hans" href="#zh-Hans">简体中文</a>
+<a lang="zh-Hant" href="#zh-Hant">繁體中文</a>
+<a lang="en" href="#en">English</a>
+<a lang="ja" href="#ja">日本語</a>
+</nav></header><main>
+<article id="zh-Hans" lang="zh-Hans"><h1>隐私政策</h1>
+<small>{{PUBLISHER}} · {{DATE}}</small>
+<p class="lead">岁记无需注册。账单、饮食、药品和随手记保存在设备上。开发者不接收这些记录，不投放广告，也不进行跨应用追踪。</p>
+<h2>哪些内容保存在本机</h2>
+<p>你输入的收支、预算、药品库存、打卡、饮食、提醒、关键字、笔记和附件用于展示、搜索、统计和自动填充。应用使用 iOS 完整文件保护，记录目录不参与常规设备备份。岁记不通过 iCloud 同步记录。</p>
+<h2>相机、照片和麦克风</h2>
+<p>只有你发起操作时才请求相应权限。拍照和选图可识别文字或食物，也可添加附件。识别在设备上进行，记账小票原图不随账单保存。听写在本机转成文字，不保留录音。主动录制的音频、导入的文件和所选照片或视频可随记录保存在本机。可在系统设置中管理权限，也可手动输入。</p>
+<h2>Apple 健康与通知</h2>
+<p>连接 Apple 健康后，岁记仅在授权范围内读取步数、步行和跑步距离、活动能量、锻炼时长与睡眠，用于展示及对比，不写入健康数据。可在「健康」App 中撤销授权。提醒由设备安排，系统通知使用通用文案。打卡不能证明实际服用，估算和识别结果不能替代医嘱。</p>
+<h2>什么时候联网</h2>
+<p>在你允许并扫描食品条码后，岁记将条码数字发给 Open Food Facts 查询营养信息。该服务能看到请求 IP，查询不含照片、账单或健康记录。可在「设置 → 数据与隐私」关闭，或改用手动录入。对方如何处理查询请查阅其隐私政策。</p>
+<h2>分享与删除</h2>
+<p>你主动分享附件时，接收方会获得副本。清除本机数据不会删除已分享的副本。记录保留至你删除。「设置 → 清除媒体数据」可按日期移除饮食、药品和保健品照片。「设置 → 清除所有用户数据」经确认会删除本机记录、关键字、附件和偏好并取消提醒。删除 App 会失去本机数据。两者都不会删除相册、文件或 Apple 健康中的原件。</p>
+<h2>联系与政策变更</h2>
+<p>本网站由 GitHub Pages 托管。访问网页时，GitHub 会出于安全目的记录并保存访问者的 IP 地址。 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隐私声明</a> 主动发送邮件时，我们仅用来信信息处理咨询。请勿发送病历、账单或其他敏感信息。可通过下方邮箱申请查询、更正或删除来信信息。政策变更会在此页更新。</p>
+<footer><a href="mailto:{{EMAIL}}">{{EMAIL}}</a>
+<a href="https://world.openfoodfacts.org/privacy">Open Food Facts · 隐私政策</a>
+<a href="support.html#zh-Hans">帮助与支持 →</a></footer></article>
+<article id="zh-Hant" lang="zh-Hant"><h1>隱私權政策</h1>
+<small>{{PUBLISHER}} · {{DATE}}</small>
+<p class="lead">歲記無需註冊。帳單、飲食、藥品和隨手記都儲存在裝置上。開發者不接收這些紀錄，不投放廣告，也不進行跨 App 追蹤。</p>
+<h2>哪些內容儲存在本機</h2>
+<p>收支、預算、藥品庫存、打卡、飲食、提醒、關鍵字、筆記和附件用於顯示、搜尋、統計和自動填寫。App 使用 iOS 完整檔案保護，紀錄目錄不納入一般裝置備份。歲記不透過 iCloud 同步紀錄。</p>
+<h2>相機、照片與麥克風</h2>
+<p>只有你發起操作時才會要求權限。拍照和選圖可辨識文字或食物，也能加入附件。辨識在裝置上進行，記帳時不保留收據原圖。聽寫在本機轉成文字，不保留錄音。主動錄製的音訊、匯入的檔案和選取的照片或影片可隨紀錄儲存在本機。可在系統設定管理權限，或改為手動輸入。</p>
+<h2>Apple 健康與通知</h2>
+<p>連接 Apple 健康後，歲記僅在授權範圍內讀取步數、步行與跑步距離、活動能量、運動時間及睡眠，用於顯示和比較，不會寫入健康資料。可在「健康」App 撤銷權限。提醒由裝置安排，系統通知採用通用文字。打卡不能證明實際服用，估算和辨識結果無法取代醫囑。</p>
+<h2>何時會連網</h2>
+<p>經你允許並掃描食品條碼後，歲記會將條碼數字傳送至 Open Food Facts 查詢營養資訊。該服務可見請求的 IP 位址，查詢不含照片、帳單或健康紀錄。可在「設定 → 資料與隱私」關閉，或改用手動輸入。對方如何處理查詢請參閱其隱私權政策。</p>
+<h2>分享與刪除</h2>
+<p>你主動分享附件時，接收方會取得副本。清除本機資料不會刪除已分享的副本。紀錄保留到你刪除。「設定 → 清除媒體資料」可依日期移除飲食、藥品和保健品照片。「設定 → 清除所有使用者資料」確認後會移除本機紀錄、關鍵字、附件及偏好並取消提醒。刪除 App 會失去本機資料。兩者都不會刪除相簿、檔案或 Apple 健康中的原件。</p>
+<h2>聯絡與政策變更</h2>
+<p>本網站由 GitHub Pages 代管。瀏覽網頁時，GitHub 會基於安全目的記錄並保存訪客的 IP 位址。 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隱私權聲明</a> 主動寄信時，我們僅用來信資訊處理諮詢。請勿寄送病歷、帳單或其他敏感資訊。可透過下方信箱申請查詢、更正或刪除來信資訊。政策變更會在此頁更新。</p>
+<footer><a href="mailto:{{EMAIL}}">{{EMAIL}}</a>
+<a href="https://world.openfoodfacts.org/privacy">Open Food Facts · 隱私權政策</a>
+<a href="support.html#zh-Hant">說明與支援 →</a></footer></article>
+<article id="en" lang="en"><h1>Privacy policy</h1>
+<small>{{PUBLISHER}} · {{DATE}}</small>
+<p class="lead">E-Count works without an account. Your transactions, meals, medicines and notes stay on your device. The developer does not receive these records, serve ads or track you across apps.</p>
+<h2>On-device records</h2>
+<p>Entries, budgets, medicine inventory, check-ins, meals, reminders, keywords, notes and attachments support display, search, summaries and autofill. The app uses iOS Complete File Protection and excludes its records folder from standard device backups. E-Count does not sync records through iCloud.</p>
+<h2>Camera, photos and microphone</h2>
+<p>You initiate each permission request. Photos can become attachments or be used for on-device text and food recognition. Receipt images are not saved with transactions. Dictation runs locally without saving audio. Recordings you create as attachments and files, photos or videos you add can be saved with your entries. Manage permissions in Settings or type instead.</p>
+<h2>Apple Health and notifications</h2>
+<p>If you connect Apple Health, the app reads only authorized steps, walking and running distance, active energy, exercise time and sleep for display and comparison. It never writes Health data. Revoke access in Health. The device schedules reminders using generic notification text. A check-in cannot confirm a dose was taken. Estimates and recognized text cannot replace medical advice.</p>
+<h2>Online requests</h2>
+<p>When you allow food barcode lookup and scan a code, E-Count sends its digits to Open Food Facts to retrieve nutrition information. The service sees your IP address. The query excludes photos, transactions and health records. Disable lookups in Settings → Data and Privacy, or enter food manually. See the provider’s policy for its data practices.</p>
+<h2>Sharing and deletion</h2>
+<p>When you choose to share an attachment, the recipient receives a copy. Clearing local data does not delete shared copies. Records remain until you delete them. Settings → Clear media removes meal, medicine and supplement photos by date. Confirm Settings → Clear all user data to remove local records, keywords, attachments and preferences and cancel reminders. Deleting the app loses local data. Neither action deletes originals in Photos, Files or Apple Health.</p>
+<h2>Contact and changes</h2>
+<p>This site is hosted on GitHub Pages. When you visit, GitHub logs and stores your IP address for security purposes. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>  If you email us, we use your message to handle your inquiry. Please omit medical records, bills and other sensitive information. Use the email below to request access, correction or deletion of your correspondence. Changes to this policy will appear here.</p>
+<footer><a href="mailto:{{EMAIL}}">{{EMAIL}}</a>
+<a href="https://world.openfoodfacts.org/privacy">Open Food Facts · Privacy policy</a>
+<a href="support.html#en">Help and support →</a></footer></article>
+<article id="ja" lang="ja"><h1>プライバシーポリシー</h1>
+<small>{{PUBLISHER}} · {{DATE}}</small>
+<p class="lead">E-Count は登録不要です。収支、食事、薬、メモの記録は端末に保存されます。開発者はこれらの記録を受け取らず、広告配信やアプリ間の追跡を行いません。</p>
+<h2>端末内のデータ</h2>
+<p>収支、予算、薬の在庫、チェックイン、食事、通知、キーワード、メモ、添付ファイルは表示、検索、集計、入力補助に使います。iOS の完全なファイル保護を適用し、記録フォルダは通常のバックアップから除外します。iCloud で記録を同期しません。</p>
+<h2>カメラ、写真、マイク</h2>
+<p>操作に応じて権限を求めます。写真は添付したり、端末内で文字や食品を認識したりするために使います。記帳時のレシート画像は保存しません。音声入力は端末で処理し、音声は残しません。添付用に録音した音声や選択した書類、写真、動画は記録と一緒に端末に保存できます。システム設定で権限を変更できます。手入力も可能です。</p>
+<h2>ヘルスケアと通知</h2>
+<p>連携すると、許可された歩数、ウォーキングとランニングの距離、アクティブエネルギー、運動時間、睡眠のみを表示と比較のために読み取ります。書き込みは行いません。「ヘルスケア」で許可を取り消せます。端末の通知には一般的な文面を使用します。チェックインは実際の服用を証明しません。推定値や認識結果を医師の指示の代わりにしないでください。</p>
+<h2>ネットワークの利用</h2>
+<p>許可後に食品バーコードをスキャンすると、栄養情報を取得するため番号を Open Food Facts に送信します。接続元の IP アドレスも相手に伝わります。写真、収支、健康記録は送りません。「設定 → データとプライバシー」でオフにするか手入力を選べます。相手側の取り扱いは同サービスのポリシーをご確認ください。</p>
+<h2>共有と削除</h2>
+<p>添付ファイルを共有すると、共有先にコピーが渡ります。端末内のデータを消去しても、共有済みのコピーは削除されません。記録は削除するまで保持されます。「設定 → メディアを消去」で食事、薬、サプリの写真を日付で削除できます。「設定 → すべてのユーザデータを消去」で確定すると、端末の記録、キーワード、添付ファイル、設定を削除し通知を解除します。アプリの削除でも端末の記録は失われます。写真、ファイル、ヘルスケアの原本には影響しません。</p>
+<h2>連絡と変更</h2>
+<p>このサイトは GitHub Pages で公開しています。閲覧時に GitHub はセキュリティのため、訪問者の IP アドレスを記録・保存します。 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub プライバシー声明</a> お問い合わせのメールは対応のために使用します。医療記録、明細などの機密情報は送らないでください。メールの開示、訂正、削除は下記窓口で受け付けます。変更はこのページでお知らせします。</p>
+<footer><a href="mailto:{{EMAIL}}">{{EMAIL}}</a>
+<a href="https://world.openfoodfacts.org/privacy">Open Food Facts · プライバシーポリシー</a>
+<a href="support.html#ja">ヘルプとサポート →</a></footer></article>
+</main></body></html>
